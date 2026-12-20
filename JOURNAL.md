@@ -129,7 +129,7 @@ Did the repo today (yep, it really took that much time, I'm burned out af). So y
 
 **2.25h**
 
-I don't have any parts yet, but I've got a 3D printer! So I printed out the case and in my opinion it was missing something. Like I think it looked like the most basic case ever.
+I don't have any parts yet, but I've got a 3D printer! So I printed out the case and in my opinion it was missing something. Like I think it looked like the most basic case ever. 
 
 ![image](https://halflife.hackclub-assets.com/sessions/vhPuIXXulHs6LeuYMclarNIsOTRiD2p5/07dcd2fb8c734dc5a9438ec05d7788e73330660c839134db3eee056bbc709d40.png)
 
