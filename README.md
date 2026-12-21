@@ -1,6 +1,7 @@
 <center><h1>Meshy50</h1></center>
 <h4>A meshtastic node based on nRF52840 Pro Micro with GPS!</h4> 
-<img width="750" height="auto" alt="Meshy50_2026-Nov-05_08-59-25PM-000_CustomizedView16964282033" src="https://github.com/user-attachments/assets/200acc66-9e6c-41c7-80b7-733e9533de00" />
+<img width="1007" height="593" alt="image" src="https://github.com/user-attachments/assets/f2dc9eb3-4136-41f7-8a54-3e2103e8eed1" />
+
 <hr>
 <h2>Components and pricing.</h2>
 
@@ -88,7 +89,7 @@ Solder everything on like on the image bellow and that battery holder on the bac
 Now go to https://flasher.meshtastic.org/ and choose "NRF52 Pro-micro DIY". Then click flash and follow what's on the screen.<br>
 <img width="1000" height="auto" alt="image" src="https://github.com/user-attachments/assets/87e78621-09c6-4860-8b11-f63fc611c7d4" /><br>
 <br>
-Then on the app configure your pins.
+Then on the app configure your pins. (I'm gonna update this section with some screenshots for more details once I build one of these nodes)
 <br>
 <table>
   <tr>
