@@ -78,15 +78,20 @@ So basically, this project is based on faketec pcb. It's about $50-70 per board 
     <td>0.96 OLED</td>
     <td>$4</td>
   </tr>
+  <tr>
+    <td>2</td>
+    <td>4.3mm head, 2.75mm diameter, 16mm length screw from an old TP-Link router</td>
+    <td>Likely about 0.5$</td></td>
+  </tr>
 </table>
 
 Remember that because of these shitty EU tarrifs, the price just straight up sadly doubles. That's why my final price is about $50-70, depending whether you buy in bulk or not.
 <hr>
 <h2>Assembly and flashing</h2>
-Solder everything on like on the image bellow and that battery holder on the back<br>
+Solder everything on like on the image bellow and that battery holder on the back. DO NOT POWER ON THE BOARD. IT CAN DESTROY THE HT-RA62! First, plug in all of the antennas, then plug in the battery. Put the PCB into the case and screw in the screws.<br>
 <img width="600" height="auto" alt="image" src="https://github.com/user-attachments/assets/c20d8d8f-57c8-49fd-ba63-3482ad21849d" /><br>
 <br>
-Now go to https://flasher.meshtastic.org/ and choose "NRF52 Pro-micro DIY". Then click flash and follow what's on the screen.<br>
+Now go to https://flasher.meshtastic.org/ and choose "NRF52 Pro-micro DIY". Then click flash and follow what's on the screen (push in is reset).<br>
 <img width="1000" height="auto" alt="image" src="https://github.com/user-attachments/assets/87e78621-09c6-4860-8b11-f63fc611c7d4" /><br>
 <br>
 Then on the app configure your pins. (I'm gonna update this section with some screenshots for more details once I build one of these nodes)
@@ -130,8 +135,8 @@ So umm, now you should be done! Yippe!
 <hr>
 Also I've made this repeater enclosure, if you want to use it, it's called Meshy50-repeater.stl!
 <img width="1000" height="auto" alt="Meshy50-repeater_2026-Nov-08_12-52-00AM-000_CustomizedView22369549720" src="https://github.com/user-attachments/assets/7def0e45-e27f-459b-9031-903c3e80e598" />
+<img width="1000" height="auto" alt="image" src="https://github.com/user-attachments/assets/0702bca6-ab1d-400e-aad8-d48c7aa10e4b" />
 
-<img width="1000" height="auto" alt="8ac05e12-ce3b-466f-bbca-a514f8749015" src="https://github.com/user-attachments/assets/3e5127bc-c838-4ab4-b5f0-0ac5eb974dad" />
 
 
 
